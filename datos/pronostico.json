@@ -1,0 +1,6655 @@
+{
+ "actualizado": "2026-12-06T13:17",
+ "modelos": [
+  {
+   "id": "ecmwf_ifs",
+   "nombre": "ECMWF (Europa)"
+  },
+  {
+   "id": "gfs_seamless",
+   "nombre": "GFS (EE.UU.)"
+  },
+  {
+   "id": "icon_seamless",
+   "nombre": "ICON (Alemania)"
+  },
+  {
+   "id": "gem_seamless",
+   "nombre": "GEM (Canadá)"
+  },
+  {
+   "id": "meteofrance_seamless",
+   "nombre": "Météo-France"
+  },
+  {
+   "id": "ukmo_seamless",
+   "nombre": "UKMO (Reino Unido)"
+  },
+  {
+   "id": "jma_seamless",
+   "nombre": "JMA (Japón)"
+  }
+ ],
+ "metodo": "Máxima, mínima y viento: a cada modelo le restamos su error típico en esta ciudad (últimos 30 días) y pesa más el que menos se equivocó. Lluvia: porcentaje de modelos que dan al menos 0.5 mm en el día. La tabla muestra lo que dice cada modelo sin corregir.",
+ "ciudades": [
+  {
+   "id": "caba",
+   "nombre": "CABA",
+   "lat": -34.6037,
+   "lon": -58.3816,
+   "aeropuertos": [
+    "SABE"
+   ],
+   "ahora": {
+    "aeropuerto": "SABE",
+    "nombre": "Aeroparque",
+    "hora": "2026-12-06T13:00",
+    "temp": 25,
+    "punto_rocio": 18,
+    "viento": 9,
+    "rafagas": null,
+    "tiempo": "despejado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SABE 061600Z 36005KT 280V040 CAVOK 25/18 Q1006 NOSIG"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 29,
+     "min": 21,
+     "viento": 23,
+     "st_max": 29,
+     "st_min": 21,
+     "uv": 8,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.2,
+     "franjas_lluvia": [],
+     "rafagas": 39,
+     "nubes": 56,
+     "cape": 920,
+     "cielo": "parcial",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 30,
+       "min": 21,
+       "mm": 1.1,
+       "rafagas": 48
+      },
+      "gfs_seamless": {
+       "max": 27,
+       "min": 18,
+       "mm": 7.8,
+       "rafagas": 51
+      },
+      "icon_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.2,
+       "rafagas": 38
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "meteofrance_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.2,
+       "rafagas": 33
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 29,
+      "modelos_con_lluvia": 2,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 37,
+      "nubes": 44,
+      "cape": 920,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "29 grados, calorcito rico. Si podés, almorzá al aire libre. Ojo con el sol: índice UV 8, protector entre las 11 y las 16.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 32,
+     "min": 21,
+     "viento": 32,
+     "st_max": 34,
+     "st_min": 18,
+     "uv": 9,
+     "prob_lluvia": 43,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 7,
+     "mm": 0.2,
+     "franjas_lluvia": [],
+     "rafagas": 51,
+     "nubes": 29,
+     "cape": 1740,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 34,
+       "min": 21,
+       "mm": 0.7,
+       "rafagas": 61
+      },
+      "gfs_seamless": {
+       "max": 32,
+       "min": 19,
+       "mm": 1.3,
+       "rafagas": 46
+      },
+      "icon_seamless": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "gem_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 1.7,
+       "rafagas": 42
+      },
+      "meteofrance_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 0.1,
+       "rafagas": 62
+      },
+      "ukmo_seamless": {
+       "max": 32,
+       "min": 20,
+       "mm": 0.2,
+       "rafagas": 49
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Ráfagas de 51 km/h. Mañana el peinado no dura ni media cuadra. Con 32° de máxima, tomá agua seguido. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "viento",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 27,
+     "min": 20,
+     "viento": 27,
+     "st_max": 27,
+     "st_min": 18,
+     "uv": 6,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 42,
+     "nubes": 90,
+     "cape": 785,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 20,
+       "mm": 0.5,
+       "rafagas": 44
+      },
+      "gfs_seamless": {
+       "max": 25,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 45
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 35
+      },
+      "gem_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 40
+      },
+      "meteofrance_seamless": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 20,
+       "mm": 11.7,
+       "rafagas": 40
+      },
+      "jma_seamless": {
+       "max": 23,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Linda máxima de 27. Remera y a disfrutar. Sumale viento, con ráfagas de 42 km/h.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 26,
+     "min": 21,
+     "viento": 25,
+     "st_max": 26,
+     "st_min": 21,
+     "uv": 8,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 22.3,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 42,
+     "nubes": 97,
+     "cape": 1065,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 19,
+       "mm": 23.0,
+       "rafagas": 40
+      },
+      "gfs_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 22.3,
+       "rafagas": 42
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 3.7,
+       "rafagas": 31
+      },
+      "gem_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 26.1,
+       "rafagas": 48
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 30.2,
+       "rafagas": 46
+      },
+      "ukmo_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 0.6,
+       "rafagas": 45
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 0.6,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se arma tormenta a la tarde y a la noche. Si tenés que salir, hacelo antes y con paraguas. Encima sopla: ráfagas de 42 km/h, agarrá bien lo que lleves. Ni frío ni calor: de 21° a 26°. UV 8: protector y gorra si vas a estar al sol.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 28,
+     "min": 18,
+     "viento": 24,
+     "st_max": 28,
+     "st_min": 18,
+     "uv": 9,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.7,
+     "franjas_lluvia": [
+      "madrugada"
+     ],
+     "rafagas": 40,
+     "nubes": 55,
+     "cape": 685,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 45
+      },
+      "gfs_seamless": {
+       "max": 30,
+       "min": 17,
+       "mm": 1.3,
+       "rafagas": 48
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 30.2,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 27,
+       "min": 16,
+       "mm": 0.0,
+       "rafagas": 32
+      },
+      "meteofrance_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 0.7,
+       "rafagas": 43
+      },
+      "ukmo_seamless": {
+       "max": 25,
+       "min": 19,
+       "mm": 4.2,
+       "rafagas": 39
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Atenti: llueve de madrugada. Hacé los mandados antes o dejalos para después. Sumale viento, con ráfagas de 40 km/h. La temperatura acompaña: 28° de máxima. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 27,
+     "min": 21,
+     "viento": 22,
+     "st_max": 27,
+     "st_min": 21,
+     "uv": 5,
+     "prob_lluvia": 0,
+     "modelos_con_lluvia": 0,
+     "modelos_total": 6,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 32,
+     "nubes": 70,
+     "cape": 810,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 31
+      },
+      "gfs_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 34
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "gem_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 40
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 28
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 0.5,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Linda máxima de 27. Remera y a disfrutar.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 27,
+     "min": 21,
+     "viento": 25,
+     "st_max": 26,
+     "st_min": 21,
+     "uv": 9,
+     "prob_lluvia": 33,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 6,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 42,
+     "nubes": 61,
+     "cape": 80,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 44
+      },
+      "gfs_seamless": {
+       "max": 24,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "icon_seamless": {
+       "max": 27,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 38
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 18,
+       "mm": 50.1,
+       "rafagas": 39
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 40
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 0.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Día dudoso: puede llover, puede que no. Un paraguas chiquito no le hace mal a nadie. Y ojo con el viento: ráfagas de 42 km/h. Máxima de 27°, para andar liviano. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 27,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 27,
+     "nubes": 57,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 28,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 28,
+     "nubes": 62,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 29,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 27,
+     "nubes": 42,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 29,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 27,
+     "nubes": 47,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 29,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 28,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 29,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 30,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 28,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 31,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 28,
+     "prob": 13,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 32,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 25,
+     "prob": 18,
+     "mm": 0.2,
+     "rafagas": 32,
+     "nubes": 26,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 25,
+     "prob": 21,
+     "mm": 0.7,
+     "rafagas": 22,
+     "nubes": 25,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 25,
+     "prob": 25,
+     "mm": 0.3,
+     "rafagas": 22,
+     "nubes": 23,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 24,
+     "prob": 27,
+     "mm": 0.1,
+     "rafagas": 23,
+     "nubes": 26,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 24,
+     "prob": 26,
+     "mm": 0.1,
+     "rafagas": 20,
+     "nubes": 31,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 23,
+     "prob": 21,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 42,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 23,
+     "prob": 16,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 29,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 23,
+     "prob": 13,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 23,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 23,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 32,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 22,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 32,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 23,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 18,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 25,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 3,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 27,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 21,
+     "nubes": 17,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 28,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 24,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 29,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 19,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 31,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 26,
+     "st": 33
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "gba-norte",
+   "nombre": "GBA Norte",
+   "lat": -34.4708,
+   "lon": -58.5286,
+   "aeropuertos": [
+    "SADF"
+   ],
+   "ahora": {
+    "aeropuerto": "SADF",
+    "nombre": "San Fernando",
+    "hora": "2026-12-06T13:00",
+    "temp": 26,
+    "punto_rocio": 17,
+    "viento": 9,
+    "rafagas": null,
+    "tiempo": "despejado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SADF 061600Z 34005KT 260V070 CAVOK 26/17 Q1006"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 30,
+     "min": 18,
+     "viento": 23,
+     "st_max": 30,
+     "st_min": 20,
+     "uv": 9,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.4,
+     "franjas_lluvia": [],
+     "rafagas": 37,
+     "nubes": 59,
+     "cape": 865,
+     "cielo": "parcial",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 29,
+       "min": 18,
+       "mm": 0.8,
+       "rafagas": 34
+      },
+      "gfs_seamless": {
+       "max": 32,
+       "min": 18,
+       "mm": 5.6,
+       "rafagas": 56
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 39
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.4,
+       "rafagas": 35
+      },
+      "meteofrance_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.2,
+       "rafagas": 33
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 20,
+       "mm": 0.4,
+       "rafagas": 26
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 29,
+      "modelos_con_lluvia": 2,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 35,
+      "nubes": 49,
+      "cape": 865,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "30 grados, calorcito rico. Si podés, almorzá al aire libre. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 32,
+     "min": 18,
+     "viento": 36,
+     "st_max": 34,
+     "st_min": 19,
+     "uv": 9,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.1,
+     "franjas_lluvia": [],
+     "rafagas": 56,
+     "nubes": 29,
+     "cape": 1870,
+     "cielo": "sol",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 31,
+       "min": 19,
+       "mm": 0.1,
+       "rafagas": 66
+      },
+      "gfs_seamless": {
+       "max": 35,
+       "min": 18,
+       "mm": 4.8,
+       "rafagas": 50
+      },
+      "icon_seamless": {
+       "max": 32,
+       "min": 21,
+       "mm": 0.1,
+       "rafagas": 58
+      },
+      "gem_seamless": {
+       "max": 31,
+       "min": 19,
+       "mm": 2.1,
+       "rafagas": 42
+      },
+      "meteofrance_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 0.1,
+       "rafagas": 62
+      },
+      "ukmo_seamless": {
+       "max": 33,
+       "min": 21,
+       "mm": 0.4,
+       "rafagas": 57
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Ráfagas de 56 km/h. Mañana el peinado no dura ni media cuadra. Ah, y pega fuerte el calor: 32°. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "viento",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 27,
+     "min": 17,
+     "viento": 28,
+     "st_max": 27,
+     "st_min": 18,
+     "uv": 6,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 44,
+     "nubes": 91,
+     "cape": 785,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 19,
+       "mm": 1.9,
+       "rafagas": 44
+      },
+      "gfs_seamless": {
+       "max": 27,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "icon_seamless": {
+       "max": 24,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 38
+      },
+      "meteofrance_seamless": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "ukmo_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 12.6,
+       "rafagas": 40
+      },
+      "jma_seamless": {
+       "max": 23,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Linda máxima de 27. Remera y a disfrutar. Y ojo con el viento: ráfagas de 44 km/h.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 26,
+     "min": 18,
+     "viento": 25,
+     "st_max": 26,
+     "st_min": 21,
+     "uv": 8,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 14.9,
+     "franjas_lluvia": [
+      "manana",
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 41,
+     "nubes": 96,
+     "cape": 1060,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 18,
+       "mm": 23.3,
+       "rafagas": 39
+      },
+      "gfs_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 27.2,
+       "rafagas": 41
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 5.7,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 19,
+       "mm": 14.9,
+       "rafagas": 44
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 30.2,
+       "rafagas": 46
+      },
+      "ukmo_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 0.9,
+       "rafagas": 40
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 0.6,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede haber tormenta a la mañana, a la tarde y a la noche. Paraguas a mano y atención a las alertas oficiales. Y ojo con el viento: ráfagas de 41 km/h. Máxima de 26° y mínima de 18°, bastante agradable. UV 8: protector y gorra si vas a estar al sol.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 28,
+     "min": 16,
+     "viento": 25,
+     "st_max": 28,
+     "st_min": 18,
+     "uv": 9,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.5,
+     "franjas_lluvia": [],
+     "rafagas": 41,
+     "nubes": 54,
+     "cape": 540,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 42
+      },
+      "gfs_seamless": {
+       "max": 32,
+       "min": 16,
+       "mm": 0.5,
+       "rafagas": 48
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 30.6,
+       "rafagas": 43
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 15,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "meteofrance_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 0.7,
+       "rafagas": 43
+      },
+      "ukmo_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 2.1,
+       "rafagas": 40
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede caer algo. Si te mojás, que no sea por no haber leído esto. Sumale viento, con ráfagas de 41 km/h. La temperatura acompaña: 28° de máxima. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 27,
+     "min": 19,
+     "viento": 23,
+     "st_max": 27,
+     "st_min": 21,
+     "uv": 4,
+     "prob_lluvia": 33,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 6,
+     "mm": 0.2,
+     "franjas_lluvia": [],
+     "rafagas": 34,
+     "nubes": 70,
+     "cape": 780,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 26,
+       "min": 20,
+       "mm": 0.9,
+       "rafagas": 28
+      },
+      "gfs_seamless": {
+       "max": 24,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 37
+      },
+      "icon_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 0.6,
+       "rafagas": 37
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 30
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 0.5,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede caer algo. Si te mojás, que no sea por no haber leído esto. La temperatura acompaña: 27° de máxima.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 27,
+     "min": 19,
+     "viento": 27,
+     "st_max": 27,
+     "st_min": 21,
+     "uv": 9,
+     "prob_lluvia": 33,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 6,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 44,
+     "nubes": 55,
+     "cape": 140,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 46
+      },
+      "gfs_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 52
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 18,
+       "mm": 67.5,
+       "rafagas": 32
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 23,
+       "mm": 0.0,
+       "rafagas": 41
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 0.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Día dudoso: puede llover, puede que no. Un paraguas chiquito no le hace mal a nadie. Encima sopla: ráfagas de 44 km/h, agarrá bien lo que lleves. La temperatura acompaña: 27° de máxima. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 27,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 61,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 28,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 64,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 28,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 23,
+     "nubes": 58,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 29,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 23,
+     "nubes": 42,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 29,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 32,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 28,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 23,
+     "nubes": 33,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 28,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 25,
+     "nubes": 35,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 26,
+     "prob": 9,
+     "mm": 0.0,
+     "rafagas": 28,
+     "nubes": 29,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 24,
+     "prob": 12,
+     "mm": 0.2,
+     "rafagas": 32,
+     "nubes": 26,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 23,
+     "prob": 17,
+     "mm": 0.7,
+     "rafagas": 27,
+     "nubes": 18,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 23,
+     "prob": 24,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 20,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 22,
+     "prob": 27,
+     "mm": 0.6,
+     "rafagas": 19,
+     "nubes": 28,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 22,
+     "prob": 26,
+     "mm": 0.1,
+     "rafagas": 19,
+     "nubes": 26,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 21,
+     "prob": 24,
+     "mm": 0.0,
+     "rafagas": 15,
+     "nubes": 38,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 21,
+     "prob": 20,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 32,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 21,
+     "prob": 16,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 23,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 20,
+     "prob": 12,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 26,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 20,
+     "prob": 9,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 41,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 21,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 9,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 23,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 6,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 25,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 6,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 27,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 25,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 29,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 22,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 30,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 18,
+     "st": 34
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "gba-sur-oeste",
+   "nombre": "GBA Sur y Oeste",
+   "lat": -34.72,
+   "lon": -58.55,
+   "aeropuertos": [
+    "SAEZ",
+    "SADP"
+   ],
+   "ahora": {
+    "aeropuerto": "SAEZ",
+    "nombre": "Ezeiza",
+    "hora": "2026-12-06T13:00",
+    "temp": 25,
+    "punto_rocio": 15,
+    "viento": 9,
+    "rafagas": null,
+    "tiempo": "despejado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SAEZ 061600Z 35005KT CAVOK 25/15 Q1006 NOSIG"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 30,
+     "min": 18,
+     "viento": 21,
+     "st_max": 31,
+     "st_min": 20,
+     "uv": 7,
+     "prob_lluvia": 43,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 7,
+     "mm": 0.3,
+     "franjas_lluvia": [],
+     "rafagas": 39,
+     "nubes": 57,
+     "cape": 830,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 31,
+       "min": 20,
+       "mm": 0.9,
+       "rafagas": 53
+      },
+      "gfs_seamless": {
+       "max": 32,
+       "min": 18,
+       "mm": 14.5,
+       "rafagas": 51
+      },
+      "icon_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 0.3,
+       "rafagas": 33
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.7,
+       "rafagas": 35
+      },
+      "meteofrance_seamless": {
+       "max": 30,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 34
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 29
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 29,
+      "modelos_con_lluvia": 2,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 38,
+      "nubes": 47,
+      "cape": 830,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "Máxima de 30. Día de anteojos de sol y de buscar la sombrita.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 33,
+     "min": 17,
+     "viento": 27,
+     "st_max": 34,
+     "st_min": 18,
+     "uv": 9,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.6,
+     "franjas_lluvia": [],
+     "rafagas": 45,
+     "nubes": 24,
+     "cape": 1650,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.6,
+       "rafagas": 43
+      },
+      "gfs_seamless": {
+       "max": 34,
+       "min": 18,
+       "mm": 1.3,
+       "rafagas": 46
+      },
+      "icon_seamless": {
+       "max": 34,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 44
+      },
+      "gem_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 1.0,
+       "rafagas": 38
+      },
+      "meteofrance_seamless": {
+       "max": 33,
+       "min": 21,
+       "mm": 1.2,
+       "rafagas": 52
+      },
+      "ukmo_seamless": {
+       "max": 34,
+       "min": 20,
+       "mm": 0.2,
+       "rafagas": 47
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se arma tormenta mañana. Si tenés que salir, hacelo antes y con paraguas. Sumale viento, con ráfagas de 45 km/h. Ah, y pega fuerte el calor: 33°. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 28,
+     "min": 17,
+     "viento": 22,
+     "st_max": 28,
+     "st_min": 18,
+     "uv": 6,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 36,
+     "nubes": 90,
+     "cape": 510,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 20,
+       "mm": 0.5,
+       "rafagas": 28
+      },
+      "gfs_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 45
+      },
+      "icon_seamless": {
+       "max": 27,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 30
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 35
+      },
+      "meteofrance_seamless": {
+       "max": 28,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 41
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 20,
+       "mm": 19.7,
+       "rafagas": 36
+      },
+      "jma_seamless": {
+       "max": 23,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "28 grados, calorcito rico. Si podés, almorzá al aire libre.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 26,
+     "min": 18,
+     "viento": 22,
+     "st_max": 27,
+     "st_min": 21,
+     "uv": 7,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 22.4,
+     "franjas_lluvia": [
+      "manana",
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 38,
+     "nubes": 96,
+     "cape": 955,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 19,
+       "mm": 24.8,
+       "rafagas": 35
+      },
+      "gfs_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 36.0,
+       "rafagas": 42
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 21,
+       "mm": 2.9,
+       "rafagas": 26
+      },
+      "gem_seamless": {
+       "max": 25,
+       "min": 19,
+       "mm": 22.8,
+       "rafagas": 44
+      },
+      "meteofrance_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 22.4,
+       "rafagas": 39
+      },
+      "ukmo_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 1.3,
+       "rafagas": 44
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 0.6,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Llueve todo el día. Paraguas, campera y paciencia. Mucha paciencia. Temperatura amable: entre 18° y 26°.",
+      "situacion": "lluvia_todo_el_dia",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 28,
+     "min": 15,
+     "viento": 22,
+     "st_max": 28,
+     "st_min": 18,
+     "uv": 9,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.7,
+     "franjas_lluvia": [],
+     "rafagas": 39,
+     "nubes": 42,
+     "cape": 665,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 42
+      },
+      "gfs_seamless": {
+       "max": 31,
+       "min": 17,
+       "mm": 0.7,
+       "rafagas": 48
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 19,
+       "mm": 34.0,
+       "rafagas": 32
+      },
+      "gem_seamless": {
+       "max": 27,
+       "min": 15,
+       "mm": 0.0,
+       "rafagas": 31
+      },
+      "meteofrance_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 0.7,
+       "rafagas": 44
+      },
+      "ukmo_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 1.2,
+       "rafagas": 36
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede caer algo. Si te mojás, que no sea por no haber leído esto. La temperatura acompaña: 28° de máxima. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 28,
+     "min": 17,
+     "viento": 18,
+     "st_max": 28,
+     "st_min": 21,
+     "uv": 5,
+     "prob_lluvia": 17,
+     "modelos_con_lluvia": 1,
+     "modelos_total": 6,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 28,
+     "nubes": 73,
+     "cape": 340,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 18
+      },
+      "gfs_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 34
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 17,
+       "mm": 0.9,
+       "rafagas": 22
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 28
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 0.5,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Linda máxima de 28. Remera y a disfrutar.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 28,
+     "min": 16,
+     "viento": 21,
+     "st_max": 28,
+     "st_min": 20,
+     "uv": 9,
+     "prob_lluvia": 50,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 6,
+     "mm": 0.3,
+     "franjas_lluvia": [],
+     "rafagas": 36,
+     "nubes": 60,
+     "cape": 60,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.6,
+       "rafagas": 27
+      },
+      "gfs_seamless": {
+       "max": 28,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 16,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 18,
+       "mm": 64.2,
+       "rafagas": 34
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 23,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 0.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Ni sí ni no. Hay chances de lluvia: paraguas plegable y que la suerte te acompañe. Llega a 28°: remera tranquilo. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 26,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 25,
+     "nubes": 59,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 28,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 57,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 29,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 63,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 29,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 27,
+     "nubes": 48,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 29,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 25,
+     "nubes": 31,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 28,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 25,
+     "nubes": 25,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 28,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 26,
+     "nubes": 27,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 26,
+     "prob": 15,
+     "mm": 0.1,
+     "rafagas": 26,
+     "nubes": 45,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 24,
+     "prob": 19,
+     "mm": 0.9,
+     "rafagas": 33,
+     "nubes": 36,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 23,
+     "prob": 23,
+     "mm": 0.9,
+     "rafagas": 20,
+     "nubes": 26,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 22,
+     "prob": 27,
+     "mm": 0.1,
+     "rafagas": 20,
+     "nubes": 26,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 22,
+     "prob": 28,
+     "mm": 0.2,
+     "rafagas": 19,
+     "nubes": 26,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 21,
+     "prob": 26,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 44,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 21,
+     "prob": 22,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 39,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 21,
+     "prob": 16,
+     "mm": 0.1,
+     "rafagas": 15,
+     "nubes": 27,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 20,
+     "prob": 12,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 21,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 20,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 31,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 20,
+     "prob": 6,
+     "mm": 0.1,
+     "rafagas": 18,
+     "nubes": 32,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 21,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 13,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 23,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 5,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 25,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 9,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 27,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 23,
+     "nubes": 15,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 28,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 23,
+     "nubes": 16,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 30,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 17,
+     "st": 33
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "la-plata",
+   "nombre": "La Plata",
+   "lat": -34.9214,
+   "lon": -57.9545,
+   "aeropuertos": [
+    "SADL"
+   ],
+   "ahora": {
+    "aeropuerto": "SADL",
+    "nombre": "La Plata",
+    "hora": "2026-12-06T13:00",
+    "temp": 24,
+    "punto_rocio": 18,
+    "viento": 11,
+    "rafagas": null,
+    "tiempo": "despejado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SADL 061600Z 05006KT CAVOK 24/18 Q1006"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 28,
+     "min": 17,
+     "viento": 19,
+     "st_max": 29,
+     "st_min": 20,
+     "uv": 8,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.6,
+     "franjas_lluvia": [],
+     "rafagas": 41,
+     "nubes": 56,
+     "cape": 1070,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 20,
+       "mm": 3.1,
+       "rafagas": 46
+      },
+      "gfs_seamless": {
+       "max": 30,
+       "min": 18,
+       "mm": 2.1,
+       "rafagas": 53
+      },
+      "icon_seamless": {
+       "max": 27,
+       "min": 19,
+       "mm": 0.6,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 38
+      },
+      "meteofrance_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 0.6,
+       "rafagas": 41
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 21,
+       "mm": 0.1,
+       "rafagas": 32
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 0.4,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 29,
+      "modelos_con_lluvia": 2,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 39,
+      "nubes": 40,
+      "cape": 1070,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "Lo peor ya pasó. De acá a la noche, seco. Llega a 28°: remera tranquilo. UV 8: protector y gorra si vas a estar al sol.",
+      "situacion": "ya_paro",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 30,
+     "min": 16,
+     "viento": 25,
+     "st_max": 33,
+     "st_min": 17,
+     "uv": 9,
+     "prob_lluvia": 43,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 46,
+     "nubes": 28,
+     "cape": 1785,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 32,
+       "min": 19,
+       "mm": 1.1,
+       "rafagas": 50
+      },
+      "gfs_seamless": {
+       "max": 34,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 46
+      },
+      "icon_seamless": {
+       "max": 31,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 1.6,
+       "rafagas": 38
+      },
+      "meteofrance_seamless": {
+       "max": 31,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 47
+      },
+      "ukmo_seamless": {
+       "max": 31,
+       "min": 19,
+       "mm": 6.7,
+       "rafagas": 45
+      },
+      "jma_seamless": {
+       "max": 27,
+       "min": 18,
+       "mm": -0.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Los modelos no se ponen de acuerdo. Nosotros tampoco. Llevá el paraguas por las dudas. Y ojo con el viento: ráfagas de 46 km/h. Llega a 30°: remera tranquilo. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 27,
+     "min": 16,
+     "viento": 20,
+     "st_max": 27,
+     "st_min": 17,
+     "uv": 7,
+     "prob_lluvia": 14,
+     "modelos_con_lluvia": 1,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 40,
+     "nubes": 90,
+     "cape": 530,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "gfs_seamless": {
+       "max": 29,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 44
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "gem_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 41
+      },
+      "meteofrance_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 42
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 7.7,
+       "rafagas": 44
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Máxima de 27. Día de anteojos de sol y de buscar la sombrita. Y ojo con el viento: ráfagas de 40 km/h.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 26,
+     "min": 17,
+     "viento": 21,
+     "st_max": 26,
+     "st_min": 20,
+     "uv": 8,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 6.8,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 43,
+     "nubes": 96,
+     "cape": 835,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 19,
+       "mm": 16.4,
+       "rafagas": 37
+      },
+      "gfs_seamless": {
+       "max": 32,
+       "min": 18,
+       "mm": 30.6,
+       "rafagas": 54
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 2.9,
+       "rafagas": 33
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 20,
+       "mm": 43.6,
+       "rafagas": 52
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 21,
+       "mm": 5.6,
+       "rafagas": 43
+      },
+      "ukmo_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 6.8,
+       "rafagas": 36
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 0.9,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se viene agua a la tarde y a la noche. Llevá paraguas aunque al salir parezca que no. Y ojo con el viento: ráfagas de 43 km/h. Temperatura amable: entre 17° y 26°. Ojo con el sol: índice UV 8, protector entre las 11 y las 16.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 27,
+     "min": 15,
+     "viento": 22,
+     "st_max": 27,
+     "st_min": 17,
+     "uv": 9,
+     "prob_lluvia": 43,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 7,
+     "mm": 0.4,
+     "franjas_lluvia": [],
+     "rafagas": 45,
+     "nubes": 41,
+     "cape": 700,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "gfs_seamless": {
+       "max": 31,
+       "min": 16,
+       "mm": 5.1,
+       "rafagas": 51
+      },
+      "icon_seamless": {
+       "max": 24,
+       "min": 18,
+       "mm": 7.0,
+       "rafagas": 41
+      },
+      "gem_seamless": {
+       "max": 25,
+       "min": 16,
+       "mm": 0.0,
+       "rafagas": 37
+      },
+      "meteofrance_seamless": {
+       "max": 28,
+       "min": 18,
+       "mm": 0.4,
+       "rafagas": 53
+      },
+      "ukmo_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 14.6,
+       "rafagas": 40
+      },
+      "jma_seamless": {
+       "max": 31,
+       "min": 19,
+       "mm": 0.2,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Cielo indeciso. Paraguas en la mochila y a la calle. Sumale viento, con ráfagas de 45 km/h. La temperatura acompaña: 27° de máxima. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 26,
+     "min": 17,
+     "viento": 16,
+     "st_max": 28,
+     "st_min": 20,
+     "uv": 7,
+     "prob_lluvia": 17,
+     "modelos_con_lluvia": 1,
+     "modelos_total": 6,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 32,
+     "nubes": 73,
+     "cape": 580,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.3,
+       "rafagas": 28
+      },
+      "gfs_seamless": {
+       "max": 28,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "icon_seamless": {
+       "max": 24,
+       "min": 17,
+       "mm": 0.6,
+       "rafagas": 26
+      },
+      "gem_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 38
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 27,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 29
+      },
+      "jma_seamless": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Cielo cubierto, sin agua a la vista. El paraguas puede descansar el viernes. Máxima de 26° y mínima de 17°, bastante agradable.",
+      "situacion": "nublado",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 26,
+     "min": 16,
+     "viento": 20,
+     "st_max": 27,
+     "st_min": 20,
+     "uv": 9,
+     "prob_lluvia": 33,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 6,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 42,
+     "nubes": 56,
+     "cape": 80,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 35
+      },
+      "gfs_seamless": {
+       "max": 26,
+       "min": 16,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "icon_seamless": {
+       "max": 27,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 39
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 20,
+       "mm": 6.6,
+       "rafagas": 47
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 41
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 21,
+       "mm": 1.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Día dudoso: puede llover, puede que no. Un paraguas chiquito no le hace mal a nadie. Encima sopla: ráfagas de 42 km/h, agarrá bien lo que lleves. Temperatura amable: entre 16° y 26°. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 25,
+     "prob": 7,
+     "mm": 0.0,
+     "rafagas": 29,
+     "nubes": 61,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 25,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 30,
+     "nubes": 54,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 26,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 29,
+     "nubes": 43,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 26,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 30,
+     "nubes": 46,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 26,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 29,
+     "nubes": 24,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 26,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 30,
+     "nubes": 13,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 25,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 30,
+     "nubes": 20,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 24,
+     "prob": 17,
+     "mm": 0.0,
+     "rafagas": 25,
+     "nubes": 38,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 22,
+     "prob": 23,
+     "mm": 0.3,
+     "rafagas": 31,
+     "nubes": 46,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 22,
+     "prob": 28,
+     "mm": 0.3,
+     "rafagas": 27,
+     "nubes": 22,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 21,
+     "prob": 32,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 30,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 21,
+     "prob": 32,
+     "mm": 0.0,
+     "rafagas": 14,
+     "nubes": 25,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 21,
+     "prob": 28,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 25,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 20,
+     "prob": 23,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 17,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 19,
+     "prob": 18,
+     "mm": 0.0,
+     "rafagas": 13,
+     "nubes": 8,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 19,
+     "prob": 11,
+     "mm": -0.0,
+     "rafagas": 13,
+     "nubes": 11,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 19,
+     "prob": 7,
+     "mm": -0.0,
+     "rafagas": 17,
+     "nubes": 14,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 19,
+     "prob": 2,
+     "mm": -0.0,
+     "rafagas": 17,
+     "nubes": 8,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 20,
+     "prob": 1,
+     "mm": -0.0,
+     "rafagas": 18,
+     "nubes": 21,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 22,
+     "prob": 1,
+     "mm": -0.0,
+     "rafagas": 18,
+     "nubes": 16,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 24,
+     "prob": 0,
+     "mm": -0.0,
+     "rafagas": 25,
+     "nubes": 10,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 26,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 24,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 27,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 20,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 28,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 25,
+     "nubes": 27,
+     "st": 32
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "cordoba",
+   "nombre": "Córdoba",
+   "lat": -31.4201,
+   "lon": -64.1888,
+   "aeropuertos": [
+    "SACO"
+   ],
+   "ahora": {
+    "aeropuerto": "SACO",
+    "nombre": "Córdoba",
+    "hora": "2026-12-06T13:00",
+    "temp": 28,
+    "punto_rocio": 16,
+    "viento": 11,
+    "rafagas": null,
+    "tiempo": "despejado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SACO 061600Z 36006KT CAVOK 28/16 Q1008 NOSIG"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 31,
+     "min": 15,
+     "viento": 25,
+     "st_max": 35,
+     "st_min": 19,
+     "uv": 10,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.5,
+     "franjas_lluvia": [],
+     "rafagas": 25,
+     "nubes": 34,
+     "cape": 1690,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 32,
+       "min": 18,
+       "mm": 0.2,
+       "rafagas": 23
+      },
+      "gfs_seamless": {
+       "max": 34,
+       "min": 19,
+       "mm": 1.0,
+       "rafagas": 21
+      },
+      "icon_seamless": {
+       "max": 30,
+       "min": 18,
+       "mm": 1.0,
+       "rafagas": 24
+      },
+      "gem_seamless": {
+       "max": 31,
+       "min": 18,
+       "mm": 1.7,
+       "rafagas": 26
+      },
+      "meteofrance_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 26
+      },
+      "ukmo_seamless": {
+       "max": 32,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 32
+      },
+      "jma_seamless": {
+       "max": 34,
+       "min": 20,
+       "mm": 0.5,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 29,
+      "modelos_con_lluvia": 2,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 24,
+      "nubes": 42,
+      "cape": 1670,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "Posible tormenta entre las 14 y las 15 h. Tené a mano el paraguas y atención al cielo. Para hoy: sin lluvia prevista, máxima de 31° y mínima de 15°, ráfagas de hasta 24 km/h.",
+      "situacion": "alerta",
+      "seria": true
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 32,
+     "min": 17,
+     "viento": 29,
+     "st_max": 34,
+     "st_min": 21,
+     "uv": 9,
+     "prob_lluvia": 57,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 7,
+     "mm": 0.9,
+     "franjas_lluvia": [],
+     "rafagas": 41,
+     "nubes": 67,
+     "cape": 1705,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 37
+      },
+      "gfs_seamless": {
+       "max": 35,
+       "min": 19,
+       "mm": 5.8,
+       "rafagas": 55
+      },
+      "icon_seamless": {
+       "max": 30,
+       "min": 21,
+       "mm": 7.8,
+       "rafagas": 43
+      },
+      "gem_seamless": {
+       "max": 31,
+       "min": 18,
+       "mm": 0.3,
+       "rafagas": 29
+      },
+      "meteofrance_seamless": {
+       "max": 33,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 35
+      },
+      "ukmo_seamless": {
+       "max": 34,
+       "min": 19,
+       "mm": 0.9,
+       "rafagas": 45
+      },
+      "jma_seamless": {
+       "max": 31,
+       "min": 23,
+       "mm": 1.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se arma tormenta mañana. Si tenés que salir, hacelo antes y con paraguas. Sumale viento, con ráfagas de 41 km/h. Y encima calor: máxima de 32°. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 24,
+     "min": 17,
+     "viento": 28,
+     "st_max": 28,
+     "st_min": 20,
+     "uv": 6,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 19.1,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "tarde"
+     ],
+     "rafagas": 35,
+     "nubes": 90,
+     "cape": 1650,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 19,
+       "mm": 11.0,
+       "rafagas": 63
+      },
+      "gfs_seamless": {
+       "max": 24,
+       "min": 18,
+       "mm": 13.2,
+       "rafagas": 45
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 21.6,
+       "rafagas": 43
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 19,
+       "mm": 10.8,
+       "rafagas": 18
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 21,
+       "mm": 19.4,
+       "rafagas": 22
+      },
+      "ukmo_seamless": {
+       "max": 24,
+       "min": 20,
+       "mm": 19.1,
+       "rafagas": 16
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 17,
+       "mm": 45.9,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "De madrugada, a la mañana y a la tarde hay condiciones de tormenta. Mirá el cielo y las alertas del SMN antes de salir. Pesado: la sensación térmica llega a 28°.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 28,
+     "min": 16,
+     "viento": 25,
+     "st_max": 31,
+     "st_min": 21,
+     "uv": 9,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 5.7,
+     "franjas_lluvia": [
+      "manana",
+      "tarde"
+     ],
+     "rafagas": 29,
+     "nubes": 39,
+     "cape": 1745,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 18,
+       "mm": 5.7,
+       "rafagas": 24
+      },
+      "gfs_seamless": {
+       "max": 29,
+       "min": 18,
+       "mm": 6.4,
+       "rafagas": 30
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 3.1,
+       "rafagas": 39
+      },
+      "gem_seamless": {
+       "max": 27,
+       "min": 17,
+       "mm": 5.7,
+       "rafagas": 14
+      },
+      "meteofrance_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 7.4,
+       "rafagas": 31
+      },
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 5.1,
+       "rafagas": 35
+      },
+      "jma_seamless": {
+       "max": 32,
+       "min": 21,
+       "mm": 1.3,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se arma tormenta a la mañana y a la tarde. Si tenés que salir, hacelo antes y con paraguas. Llega a 28°: remera tranquilo. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 27,
+     "min": 15,
+     "viento": 28,
+     "st_max": 28,
+     "st_min": 19,
+     "uv": 9,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 2.3,
+     "franjas_lluvia": [
+      "noche"
+     ],
+     "rafagas": 33,
+     "nubes": 74,
+     "cape": 765,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 18,
+       "mm": 0.6,
+       "rafagas": 33
+      },
+      "gfs_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 1.3,
+       "rafagas": 32
+      },
+      "icon_seamless": {
+       "max": 29,
+       "min": 17,
+       "mm": 2.3,
+       "rafagas": 31
+      },
+      "gem_seamless": {
+       "max": 26,
+       "min": 17,
+       "mm": 39.9,
+       "rafagas": 37
+      },
+      "meteofrance_seamless": {
+       "max": 27,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "ukmo_seamless": {
+       "max": 27,
+       "min": 16,
+       "mm": 3.2,
+       "rafagas": 38
+      },
+      "jma_seamless": {
+       "max": 27,
+       "min": 23,
+       "mm": 4.6,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se viene agua a la noche. Llevá paraguas aunque al salir parezca que no. La temperatura acompaña: 27° de máxima. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 23,
+     "min": 15,
+     "viento": 23,
+     "st_max": 26,
+     "st_min": 18,
+     "uv": 7,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 6,
+     "mm": 9.3,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "tarde"
+     ],
+     "rafagas": 27,
+     "nubes": 82,
+     "cape": 530,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 25,
+       "min": 17,
+       "mm": 5.6,
+       "rafagas": 36
+      },
+      "gfs_seamless": {
+       "max": 25,
+       "min": 17,
+       "mm": 13.1,
+       "rafagas": 34
+      },
+      "icon_seamless": {
+       "max": 23,
+       "min": 18,
+       "mm": 13.6,
+       "rafagas": 29
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 18,
+       "mm": 5.3,
+       "rafagas": 14
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 24,
+       "min": 18,
+       "mm": 20.6,
+       "rafagas": 22
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 18,
+       "mm": 1.8,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Día de lluvia completo. Si podés trabajar desde casa, el viernes es el día de pedirlo. Ni frío ni calor: de 15° a 23°.",
+      "situacion": "lluvia_todo_el_dia",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 27,
+     "min": 16,
+     "viento": 25,
+     "st_max": 28,
+     "st_min": 21,
+     "uv": 10,
+     "prob_lluvia": 67,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 6,
+     "mm": 2.9,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "tarde"
+     ],
+     "rafagas": 29,
+     "nubes": 59,
+     "cape": 860,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 26,
+       "min": 18,
+       "mm": 5.5,
+       "rafagas": 39
+      },
+      "gfs_seamless": {
+       "max": 30,
+       "min": 19,
+       "mm": 0.4,
+       "rafagas": 24
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 1.2,
+       "rafagas": 31
+      },
+      "gem_seamless": {
+       "max": 22,
+       "min": 19,
+       "mm": 4.5,
+       "rafagas": 19
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 9.8,
+       "rafagas": 29
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 18,
+       "mm": 0.2,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Lluvia todo el día. Salí con tiempo, que el tránsito el sábado va a paso de tortuga. La temperatura acompaña: 27° de máxima. Ojo con el sol: índice UV 10, protector entre las 11 y las 16.",
+      "situacion": "lluvia_todo_el_dia",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 28,
+     "prob": 7,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 30,
+     "st": 34
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 29,
+     "prob": 18,
+     "mm": 0.3,
+     "rafagas": 18,
+     "nubes": 31,
+     "st": 34
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 30,
+     "prob": 25,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 50,
+     "st": 34
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 30,
+     "prob": 26,
+     "mm": 0.1,
+     "rafagas": 19,
+     "nubes": 49,
+     "st": 33
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 30,
+     "prob": 23,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 38,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 29,
+     "prob": 16,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 51,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 28,
+     "prob": 12,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 64,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 27,
+     "prob": 7,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 47,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 25,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 13,
+     "nubes": 41,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 24,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 13,
+     "nubes": 33,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 23,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 11,
+     "nubes": 27,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 22,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 10,
+     "nubes": 37,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 22,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 42,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 21,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 29,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 20,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 30,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 19,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 7,
+     "nubes": 35,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 19,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 7,
+     "nubes": 53,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 19,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 7,
+     "nubes": 47,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 20,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 50,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 22,
+     "prob": 7,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 51,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 24,
+     "prob": 7,
+     "mm": 0.0,
+     "rafagas": 10,
+     "nubes": 48,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 26,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 53,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 28,
+     "prob": 8,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 59,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 29,
+     "prob": 11,
+     "mm": 0.1,
+     "rafagas": 26,
+     "nubes": 67,
+     "st": 33
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": {
+    "nivel": "posible",
+    "desde": "14",
+    "hasta": "15",
+    "dia": "2026-12-06",
+    "detalles": [],
+    "rafagas": 13
+   },
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "rosario",
+   "nombre": "Rosario",
+   "lat": -32.9442,
+   "lon": -60.6505,
+   "aeropuertos": [
+    "SAAR"
+   ],
+   "ahora": {
+    "aeropuerto": "SAAR",
+    "nombre": "Rosario",
+    "hora": "2026-12-06T13:00",
+    "temp": 27,
+    "punto_rocio": 17,
+    "viento": 24,
+    "rafagas": null,
+    "tiempo": "algunas nubes",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SAAR 061600Z 02013KT 9999 FEW035 27/17 Q1006"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 29,
+     "min": 16,
+     "viento": 25,
+     "st_max": 32,
+     "st_min": 19,
+     "uv": 9,
+     "prob_lluvia": 71,
+     "modelos_con_lluvia": 5,
+     "modelos_total": 7,
+     "mm": 1.5,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana"
+     ],
+     "rafagas": 29,
+     "nubes": 43,
+     "cape": 1320,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 18,
+       "mm": 7.8,
+       "rafagas": 26
+      },
+      "gfs_seamless": {
+       "max": 34,
+       "min": 18,
+       "mm": 0.1,
+       "rafagas": 39
+      },
+      "icon_seamless": {
+       "max": 29,
+       "min": 17,
+       "mm": 3.8,
+       "rafagas": 25
+      },
+      "gem_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 1.5,
+       "rafagas": 30
+      },
+      "meteofrance_seamless": {
+       "max": 29,
+       "min": 18,
+       "mm": 1.3,
+       "rafagas": 28
+      },
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 12.0,
+       "rafagas": 24
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 19,
+       "mm": 0.1,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 0,
+      "modelos_con_lluvia": 0,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 25,
+      "nubes": 38,
+      "cape": 1320,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "La lluvia ya pasó. Si te mojaste temprano, a la tarde te secás. Máxima de 29°, para andar liviano. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "ya_paro",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 34,
+     "min": 18,
+     "viento": 22,
+     "st_max": 38,
+     "st_min": 23,
+     "uv": 9,
+     "prob_lluvia": 0,
+     "modelos_con_lluvia": 0,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 25,
+     "nubes": 58,
+     "cape": 2515,
+     "cielo": "parcial",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 32,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 20
+      },
+      "gfs_seamless": {
+       "max": 39,
+       "min": 21,
+       "mm": 0.2,
+       "rafagas": 52
+      },
+      "icon_seamless": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 20
+      },
+      "gem_seamless": {
+       "max": 32,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 17
+      },
+      "meteofrance_seamless": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 23
+      },
+      "ukmo_seamless": {
+       "max": 32,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 17
+      },
+      "jma_seamless": {
+       "max": 37,
+       "min": 20,
+       "mm": -0.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Calor de 34. Ideal para un helado. O dos. Pesado: la sensación térmica llega a 38°. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "calor",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 29,
+     "min": 19,
+     "viento": 30,
+     "st_max": 29,
+     "st_min": 22,
+     "uv": 3,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 2.4,
+     "franjas_lluvia": [
+      "manana"
+     ],
+     "rafagas": 38,
+     "nubes": 95,
+     "cape": 1610,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 20,
+       "mm": 8.0,
+       "rafagas": 41
+      },
+      "gfs_seamless": {
+       "max": 27,
+       "min": 18,
+       "mm": 3.8,
+       "rafagas": 53
+      },
+      "icon_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.3,
+       "rafagas": 33
+      },
+      "gem_seamless": {
+       "max": 30,
+       "min": 24,
+       "mm": 1.0,
+       "rafagas": 32
+      },
+      "meteofrance_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 2.6,
+       "rafagas": 35
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 2.4,
+       "rafagas": 32
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 1.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede haber tormenta a la mañana. Paraguas a mano y atención a las alertas oficiales. Llega a 29°: remera tranquilo.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 27,
+     "min": 18,
+     "viento": 27,
+     "st_max": 29,
+     "st_min": 22,
+     "uv": 7,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 18.6,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "tarde"
+     ],
+     "rafagas": 31,
+     "nubes": 83,
+     "cape": 1590,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 27,
+       "min": 20,
+       "mm": 13.2,
+       "rafagas": 36
+      },
+      "gfs_seamless": {
+       "max": 28,
+       "min": 18,
+       "mm": 16.7,
+       "rafagas": 35
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 18.6,
+       "rafagas": 30
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 22,
+       "mm": 2.2,
+       "rafagas": 30
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 29.4,
+       "rafagas": 29
+      },
+      "ukmo_seamless": {
+       "max": 23,
+       "min": 21,
+       "mm": 25.3,
+       "rafagas": 29
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 27.5,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "De madrugada, a la mañana y a la tarde hay condiciones de tormenta. Mirá el cielo y las alertas del SMN antes de salir. La temperatura acompaña: 27° de máxima.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 29,
+     "min": 16,
+     "viento": 23,
+     "st_max": 30,
+     "st_min": 19,
+     "uv": 9,
+     "prob_lluvia": 0,
+     "modelos_con_lluvia": 0,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 29,
+     "nubes": 66,
+     "cape": 275,
+     "cielo": "parcial",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 35
+      },
+      "gfs_seamless": {
+       "max": 33,
+       "min": 16,
+       "mm": 0.0,
+       "rafagas": 45
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 20
+      },
+      "meteofrance_seamless": {
+       "max": 29,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 21
+      },
+      "ukmo_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 20
+      },
+      "jma_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Máxima de 29. Día de anteojos de sol y de buscar la sombrita. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "calorcito",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 29,
+     "min": 18,
+     "viento": 26,
+     "st_max": 29,
+     "st_min": 21,
+     "uv": 5,
+     "prob_lluvia": 33,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 6,
+     "mm": 0.3,
+     "franjas_lluvia": [],
+     "rafagas": 30,
+     "nubes": 79,
+     "cape": 430,
+     "cielo": "dudoso",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 29,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 29
+      },
+      "gfs_seamless": {
+       "max": 29,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "icon_seamless": {
+       "max": 27,
+       "min": 19,
+       "mm": 0.3,
+       "rafagas": 23
+      },
+      "gem_seamless": {
+       "max": 30,
+       "min": 21,
+       "mm": 2.7,
+       "rafagas": 30
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 28,
+       "min": 21,
+       "mm": 0.3,
+       "rafagas": 20
+      },
+      "jma_seamless": {
+       "max": 24,
+       "min": 20,
+       "mm": 2.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Ni sí ni no. Hay chances de lluvia: paraguas plegable y que la suerte te acompañe. Máxima de 29°, para andar liviano.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 29,
+     "min": 18,
+     "viento": 28,
+     "st_max": 29,
+     "st_min": 21,
+     "uv": 9,
+     "prob_lluvia": 50,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 6,
+     "mm": 0.3,
+     "franjas_lluvia": [],
+     "rafagas": 37,
+     "nubes": 59,
+     "cape": 380,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 22,
+       "mm": 0.6,
+       "rafagas": 43
+      },
+      "gfs_seamless": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 50
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 31
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 21,
+       "mm": 25.8,
+       "rafagas": 31
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 0.0,
+       "rafagas": 30
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 1.2,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Cielo indeciso. Paraguas en la mochila y a la calle. Máxima de 29°, para andar liviano. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 26,
+     "prob": 12,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 54,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 27,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 48,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 27,
+     "prob": 11,
+     "mm": 0.0,
+     "rafagas": 21,
+     "nubes": 47,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 27,
+     "prob": 11,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 22,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 28,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 23,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 27,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 34,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 26,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 10,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 24,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 34,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 23,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 15,
+     "nubes": 53,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 22,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 12,
+     "nubes": 34,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 22,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 10,
+     "nubes": 43,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 21,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 33,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 21,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 10,
+     "nubes": 31,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 20,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 12,
+     "nubes": 11,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 20,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 12,
+     "nubes": 11,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 20,
+     "prob": 4,
+     "mm": -0.0,
+     "rafagas": 11,
+     "nubes": 15,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 20,
+     "prob": 2,
+     "mm": -0.0,
+     "rafagas": 13,
+     "nubes": 28,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 20,
+     "prob": 1,
+     "mm": -0.0,
+     "rafagas": 14,
+     "nubes": 35,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 21,
+     "prob": 1,
+     "mm": -0.0,
+     "rafagas": 15,
+     "nubes": 44,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 23,
+     "prob": 0,
+     "mm": -0.0,
+     "rafagas": 15,
+     "nubes": 34,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 25,
+     "prob": 0,
+     "mm": -0.0,
+     "rafagas": 16,
+     "nubes": 44,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 27,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 53,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 29,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 42,
+     "st": 35
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 30,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 38,
+     "st": 36
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "mendoza",
+   "nombre": "Mendoza",
+   "lat": -32.8895,
+   "lon": -68.8458,
+   "aeropuertos": [
+    "SAME"
+   ],
+   "ahora": {
+    "aeropuerto": "SAME",
+    "nombre": "Mendoza",
+    "hora": "2026-12-06T13:00",
+    "temp": 27,
+    "punto_rocio": 14,
+    "viento": 7,
+    "rafagas": null,
+    "tiempo": "parcialmente nublado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SAME 061600Z VRB04KT 9999 FEW045 SCT180 27/14 Q1008"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 32,
+     "min": 18,
+     "viento": 25,
+     "st_max": 30,
+     "st_min": 18,
+     "uv": 9,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.2,
+     "franjas_lluvia": [],
+     "rafagas": 38,
+     "nubes": 65,
+     "cape": 605,
+     "cielo": "parcial",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 30,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 43
+      },
+      "gfs_seamless": {
+       "max": 31,
+       "min": 19,
+       "mm": 1.5,
+       "rafagas": 40
+      },
+      "icon_seamless": {
+       "max": 30,
+       "min": 18,
+       "mm": 0.6,
+       "rafagas": 45
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 16,
+       "mm": 0.2,
+       "rafagas": 26
+      },
+      "meteofrance_seamless": {
+       "max": 32,
+       "min": 20,
+       "mm": 0.2,
+       "rafagas": 42
+      },
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 31
+      },
+      "jma_seamless": {
+       "max": 27,
+       "min": 21,
+       "mm": 0.1,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 14,
+      "modelos_con_lluvia": 1,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 25,
+      "nubes": 69,
+      "cape": 475,
+      "cielo": "parcial",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "Máxima de 32. Es un buen día para hacerte amigo de alguien con pileta. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "calor",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 33,
+     "min": 20,
+     "viento": 26,
+     "st_max": 32,
+     "st_min": 20,
+     "uv": 10,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 1.8,
+     "franjas_lluvia": [
+      "noche"
+     ],
+     "rafagas": 35,
+     "nubes": 31,
+     "cape": 1590,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 32,
+       "min": 20,
+       "mm": 0.1,
+       "rafagas": 52
+      },
+      "gfs_seamless": {
+       "max": 33,
+       "min": 22,
+       "mm": 5.8,
+       "rafagas": 32
+      },
+      "icon_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 7.0,
+       "rafagas": 32
+      },
+      "gem_seamless": {
+       "max": 32,
+       "min": 18,
+       "mm": 1.0,
+       "rafagas": 29
+      },
+      "meteofrance_seamless": {
+       "max": 31,
+       "min": 21,
+       "mm": 1.8,
+       "rafagas": 32
+      },
+      "ukmo_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 28.4,
+       "rafagas": 36
+      },
+      "jma_seamless": {
+       "max": 28,
+       "min": 23,
+       "mm": 1.8,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "A la noche hay condiciones de tormenta. Mirá el cielo y las alertas del SMN antes de salir. Y encima calor: máxima de 33°. Ojo con el sol: índice UV 10, protector entre las 11 y las 16.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 29,
+     "min": 18,
+     "viento": 25,
+     "st_max": 27,
+     "st_min": 17,
+     "uv": 10,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 7.9,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 36,
+     "nubes": 64,
+     "cape": 1735,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 26,
+       "min": 16,
+       "mm": 7.4,
+       "rafagas": 48
+      },
+      "gfs_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 6.4,
+       "rafagas": 49
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 18,
+       "mm": 4.7,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 16,
+       "mm": 7.9,
+       "rafagas": 17
+      },
+      "meteofrance_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 15.2,
+       "rafagas": 34
+      },
+      "ukmo_seamless": {
+       "max": 25,
+       "min": 17,
+       "mm": 21.3,
+       "rafagas": 34
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 10.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede haber tormenta de madrugada, a la mañana, a la tarde y a la noche. Paraguas a mano y atención a las alertas oficiales. La temperatura acompaña: 29° de máxima. UV 10: protector y gorra si vas a estar al sol.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 29,
+     "min": 17,
+     "viento": 23,
+     "st_max": 27,
+     "st_min": 17,
+     "uv": 10,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 1.2,
+     "franjas_lluvia": [],
+     "rafagas": 33,
+     "nubes": 38,
+     "cape": 1050,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 16,
+       "mm": 0.6,
+       "rafagas": 34
+      },
+      "gfs_seamless": {
+       "max": 29,
+       "min": 18,
+       "mm": 0.9,
+       "rafagas": 33
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 17,
+       "mm": 1.8,
+       "rafagas": 42
+      },
+      "gem_seamless": {
+       "max": 27,
+       "min": 15,
+       "mm": 7.0,
+       "rafagas": 24
+      },
+      "meteofrance_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 1.2,
+       "rafagas": 37
+      },
+      "ukmo_seamless": {
+       "max": 26,
+       "min": 18,
+       "mm": 1.5,
+       "rafagas": 27
+      },
+      "jma_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 0.4,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede haber tormenta el miércoles. Paraguas a mano y atención a las alertas oficiales. Llega a 29°: remera tranquilo. Ojo con el sol: índice UV 10, protector entre las 11 y las 16.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 26,
+     "min": 18,
+     "viento": 22,
+     "st_max": 24,
+     "st_min": 17,
+     "uv": 8,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 3.2,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 34,
+     "nubes": 81,
+     "cape": 620,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 23,
+       "min": 16,
+       "mm": 3.2,
+       "rafagas": 40
+      },
+      "gfs_seamless": {
+       "max": 26,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 32
+      },
+      "icon_seamless": {
+       "max": 22,
+       "min": 18,
+       "mm": 3.4,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 16,
+       "mm": 0.5,
+       "rafagas": 28
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 0.6,
+       "rafagas": 35
+      },
+      "ukmo_seamless": {
+       "max": 24,
+       "min": 16,
+       "mm": 7.5,
+       "rafagas": 35
+      },
+      "jma_seamless": {
+       "max": 23,
+       "min": 16,
+       "mm": 5.3,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "A la tarde y a la noche se larga. Organizate para no quedar como sopa en la parada. Máxima de 26° y mínima de 18°, bastante agradable. Ojo con el sol: índice UV 8, protector entre las 11 y las 16.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 25,
+     "min": 16,
+     "viento": 19,
+     "st_max": 22,
+     "st_min": 14,
+     "uv": 7,
+     "prob_lluvia": 67,
+     "modelos_con_lluvia": 4,
+     "modelos_total": 6,
+     "mm": 2.5,
+     "franjas_lluvia": [
+      "madrugada"
+     ],
+     "rafagas": 28,
+     "nubes": 73,
+     "cape": 180,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 21,
+       "min": 15,
+       "mm": 2.5,
+       "rafagas": 34
+      },
+      "gfs_seamless": {
+       "max": 26,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "icon_seamless": {
+       "max": 23,
+       "min": 16,
+       "mm": 0.2,
+       "rafagas": 29
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 15,
+       "mm": 2.6,
+       "rafagas": 21
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 22,
+       "min": 14,
+       "mm": 6.0,
+       "rafagas": 28
+      },
+      "jma_seamless": {
+       "max": 17,
+       "min": 14,
+       "mm": 6.6,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Lluvia de madrugada. El paraguas va en la mochila, no en el perchero. Temperatura amable: entre 16° y 25°.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 26,
+     "min": 17,
+     "viento": 21,
+     "st_max": 22,
+     "st_min": 15,
+     "uv": 8,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 6,
+     "mm": 2.5,
+     "franjas_lluvia": [
+      "manana",
+      "noche"
+     ],
+     "rafagas": 30,
+     "nubes": 71,
+     "cape": 800,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 21,
+       "min": 15,
+       "mm": 10.6,
+       "rafagas": 48
+      },
+      "gfs_seamless": {
+       "max": 28,
+       "min": 20,
+       "mm": 0.7,
+       "rafagas": 29
+      },
+      "icon_seamless": {
+       "max": 26,
+       "min": 17,
+       "mm": 1.9,
+       "rafagas": 30
+      },
+      "gem_seamless": {
+       "max": 22,
+       "min": 15,
+       "mm": 3.1,
+       "rafagas": 17
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 19,
+       "min": 15,
+       "mm": 15.0,
+       "rafagas": 24
+      },
+      "jma_seamless": {
+       "max": 20,
+       "min": 16,
+       "mm": 0.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "A la mañana y a la noche se larga. Organizate para no quedar como sopa en la parada. Temperatura amable: entre 17° y 26°. Ojo con el sol: índice UV 8, protector entre las 11 y las 16.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 28,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 80,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 29,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 21,
+     "nubes": 72,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 30,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 80,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 30,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 62,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 31,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 21,
+     "nubes": 71,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 31,
+     "prob": 9,
+     "mm": 0.0,
+     "rafagas": 21,
+     "nubes": 46,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 30,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 40,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 30,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 37,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 28,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 15,
+     "nubes": 26,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 27,
+     "prob": 10,
+     "mm": 0.1,
+     "rafagas": 12,
+     "nubes": 35,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 26,
+     "prob": 11,
+     "mm": 0.0,
+     "rafagas": 13,
+     "nubes": 34,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 25,
+     "prob": 12,
+     "mm": 0.1,
+     "rafagas": 15,
+     "nubes": 27,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 24,
+     "prob": 13,
+     "mm": 0.1,
+     "rafagas": 13,
+     "nubes": 30,
+     "st": 24
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 24,
+     "prob": 15,
+     "mm": 0.1,
+     "rafagas": 10,
+     "nubes": 20,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 23,
+     "prob": 15,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 10,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 23,
+     "prob": 15,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 11,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 22,
+     "prob": 15,
+     "mm": 0.0,
+     "rafagas": 15,
+     "nubes": 8,
+     "st": 21
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 22,
+     "prob": 15,
+     "mm": 0.0,
+     "rafagas": 14,
+     "nubes": 8,
+     "st": 21
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 22,
+     "prob": 19,
+     "mm": 0.1,
+     "rafagas": 11,
+     "nubes": 13,
+     "st": 21
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 23,
+     "prob": 20,
+     "mm": 0.0,
+     "rafagas": 11,
+     "nubes": 11,
+     "st": 22
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 25,
+     "prob": 20,
+     "mm": 0.0,
+     "rafagas": 14,
+     "nubes": 11,
+     "st": 23
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 26,
+     "prob": 15,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 13,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 27,
+     "prob": 9,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 16,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 28,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 20,
+     "nubes": 20,
+     "st": 29
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "tucuman",
+   "nombre": "Tucumán",
+   "lat": -26.8083,
+   "lon": -65.2176,
+   "aeropuertos": [
+    "SANT"
+   ],
+   "ahora": {
+    "aeropuerto": "SANT",
+    "nombre": "Tucumán",
+    "hora": "2026-12-06T13:00",
+    "temp": 30,
+    "punto_rocio": 20,
+    "viento": 11,
+    "rafagas": null,
+    "tiempo": "algunas nubes",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SANT 061600Z 18006KT 9999 FEW045 30/20 Q1007"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 34,
+     "min": 19,
+     "viento": 17,
+     "st_max": 37,
+     "st_min": 22,
+     "uv": 10,
+     "prob_lluvia": 14,
+     "modelos_con_lluvia": 1,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 23,
+     "nubes": 10,
+     "cape": 1855,
+     "cielo": "sol",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 31,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 25
+      },
+      "gfs_seamless": {
+       "max": 34,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "icon_seamless": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 23
+      },
+      "gem_seamless": {
+       "max": 35,
+       "min": 20,
+       "mm": 0.4,
+       "rafagas": 14
+      },
+      "meteofrance_seamless": {
+       "max": 34,
+       "min": 21,
+       "mm": 0.0,
+       "rafagas": 29
+      },
+      "ukmo_seamless": {
+       "max": 33,
+       "min": 20,
+       "mm": 0.0,
+       "rafagas": 23
+      },
+      "jma_seamless": {
+       "max": 36,
+       "min": 23,
+       "mm": 2.0,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 0,
+      "modelos_con_lluvia": 0,
+      "modelos_total": 7,
+      "mm": 0.0,
+      "franjas_lluvia": [],
+      "rafagas": 20,
+      "nubes": 15,
+      "cape": 1855,
+      "cielo": "sol",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "Calor de 34. Ideal para un helado. O dos. Ojo con el sol: índice UV 10, protector entre las 11 y las 16.",
+      "situacion": "calor",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 35,
+     "min": 21,
+     "viento": 19,
+     "st_max": 38,
+     "st_min": 25,
+     "uv": 9,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 3.0,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 28,
+     "nubes": 44,
+     "cape": 2795,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 34,
+       "min": 21,
+       "mm": 2.3,
+       "rafagas": 28
+      },
+      "gfs_seamless": {
+       "max": 34,
+       "min": 21,
+       "mm": 3.0,
+       "rafagas": 13
+      },
+      "icon_seamless": {
+       "max": 34,
+       "min": 24,
+       "mm": 3.5,
+       "rafagas": 34
+      },
+      "gem_seamless": {
+       "max": 33,
+       "min": 21,
+       "mm": 5.2,
+       "rafagas": 20
+      },
+      "meteofrance_seamless": {
+       "max": 35,
+       "min": 23,
+       "mm": 0.3,
+       "rafagas": 32
+      },
+      "ukmo_seamless": {
+       "max": 36,
+       "min": 24,
+       "mm": 2.0,
+       "rafagas": 43
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 25,
+       "mm": 11.9,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "A la tarde y a la noche hay condiciones de tormenta. Mirá el cielo y las alertas del SMN antes de salir. Con 35° de máxima, tomá agua seguido. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 31,
+     "min": 20,
+     "viento": 21,
+     "st_max": 34,
+     "st_min": 24,
+     "uv": 2,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 12.3,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 32,
+     "nubes": 63,
+     "cape": 2160,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 29,
+       "min": 22,
+       "mm": 12.3,
+       "rafagas": 37
+      },
+      "gfs_seamless": {
+       "max": 24,
+       "min": 19,
+       "mm": 2.1,
+       "rafagas": 32
+      },
+      "icon_seamless": {
+       "max": 25,
+       "min": 22,
+       "mm": 2.2,
+       "rafagas": 30
+      },
+      "gem_seamless": {
+       "max": 32,
+       "min": 20,
+       "mm": 14.3,
+       "rafagas": 25
+      },
+      "meteofrance_seamless": {
+       "max": 34,
+       "min": 23,
+       "mm": 4.0,
+       "rafagas": 36
+      },
+      "ukmo_seamless": {
+       "max": 36,
+       "min": 21,
+       "mm": 41.9,
+       "rafagas": 33
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 33.3,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "A la tarde y a la noche hay condiciones de tormenta. Mirá el cielo y las alertas del SMN antes de salir. Máxima de 31°, para andar liviano.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 31,
+     "min": 19,
+     "viento": 19,
+     "st_max": 34,
+     "st_min": 23,
+     "uv": 10,
+     "prob_lluvia": 71,
+     "modelos_con_lluvia": 5,
+     "modelos_total": 7,
+     "mm": 1.3,
+     "franjas_lluvia": [
+      "madrugada"
+     ],
+     "rafagas": 24,
+     "nubes": 48,
+     "cape": 1995,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 28,
+       "min": 20,
+       "mm": 12.1,
+       "rafagas": 37
+      },
+      "gfs_seamless": {
+       "max": 31,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 14
+      },
+      "icon_seamless": {
+       "max": 31,
+       "min": 20,
+       "mm": 1.3,
+       "rafagas": 30
+      },
+      "gem_seamless": {
+       "max": 29,
+       "min": 19,
+       "mm": 0.0,
+       "rafagas": 12
+      },
+      "meteofrance_seamless": {
+       "max": 32,
+       "min": 23,
+       "mm": 0.8,
+       "rafagas": 31
+      },
+      "ukmo_seamless": {
+       "max": 30,
+       "min": 21,
+       "mm": 3.6,
+       "rafagas": 22
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 21,
+       "mm": 8.3,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede haber tormenta de madrugada. Paraguas a mano y atención a las alertas oficiales. La temperatura acompaña: 31° de máxima. UV 10: protector y gorra si vas a estar al sol.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 30,
+     "min": 21,
+     "viento": 17,
+     "st_max": 33,
+     "st_min": 26,
+     "uv": 8,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 2.1,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 24,
+     "nubes": 89,
+     "cape": 2775,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 30,
+       "min": 20,
+       "mm": 6.8,
+       "rafagas": 34
+      },
+      "gfs_seamless": {
+       "max": 30,
+       "min": 22,
+       "mm": 1.2,
+       "rafagas": 19
+      },
+      "icon_seamless": {
+       "max": 32,
+       "min": 23,
+       "mm": 2.0,
+       "rafagas": 21
+      },
+      "gem_seamless": {
+       "max": 28,
+       "min": 22,
+       "mm": 3.9,
+       "rafagas": 16
+      },
+      "meteofrance_seamless": {
+       "max": 29,
+       "min": 25,
+       "mm": 2.1,
+       "rafagas": 29
+      },
+      "ukmo_seamless": {
+       "max": 31,
+       "min": 23,
+       "mm": 1.5,
+       "rafagas": 26
+      },
+      "jma_seamless": {
+       "max": 30,
+       "min": 23,
+       "mm": 14.6,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se arma tormenta a la tarde y a la noche. Si tenés que salir, hacelo antes y con paraguas. Máxima de 30°, para andar liviano. UV 8: protector y gorra si vas a estar al sol.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 24,
+     "min": 20,
+     "viento": 19,
+     "st_max": 28,
+     "st_min": 23,
+     "uv": 2,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 6,
+     "mm": 9.1,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 28,
+     "nubes": 98,
+     "cape": 1560,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 21,
+       "mm": 26.1,
+       "rafagas": 32
+      },
+      "gfs_seamless": {
+       "max": 23,
+       "min": 18,
+       "mm": 7.1,
+       "rafagas": 27
+      },
+      "icon_seamless": {
+       "max": 23,
+       "min": 22,
+       "mm": 3.1,
+       "rafagas": 35
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 21,
+       "mm": 10.4,
+       "rafagas": 11
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 25,
+       "min": 21,
+       "mm": 7.8,
+       "rafagas": 33
+      },
+      "jma_seamless": {
+       "max": 26,
+       "min": 21,
+       "mm": 36.5,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Puede haber tormenta de madrugada, a la mañana, a la tarde y a la noche. Paraguas a mano y atención a las alertas oficiales. Con la humedad se siente como 28°.",
+      "situacion": "tormenta_posible",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 26,
+     "min": 19,
+     "viento": 16,
+     "st_max": 29,
+     "st_min": 23,
+     "uv": 6,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 6,
+     "mm": 4.9,
+     "franjas_lluvia": [
+      "madrugada",
+      "manana",
+      "noche"
+     ],
+     "rafagas": 19,
+     "nubes": 87,
+     "cape": 590,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 25,
+       "min": 19,
+       "mm": 7.5,
+       "rafagas": 19
+      },
+      "gfs_seamless": {
+       "max": 27,
+       "min": 18,
+       "mm": 2.3,
+       "rafagas": 17
+      },
+      "icon_seamless": {
+       "max": 22,
+       "min": 21,
+       "mm": 1.8,
+       "rafagas": 23
+      },
+      "gem_seamless": {
+       "max": 24,
+       "min": 21,
+       "mm": 6.1,
+       "rafagas": 12
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 28,
+       "min": 21,
+       "mm": 9.6,
+       "rafagas": 24
+      },
+      "jma_seamless": {
+       "max": 29,
+       "min": 20,
+       "mm": 3.7,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Día gris y mojado de principio a fin. El paraguas no es opcional. Máxima de 26° y mínima de 19°, bastante agradable.",
+      "situacion": "lluvia_todo_el_dia",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 31,
+     "prob": 1,
+     "mm": 0.0,
+     "rafagas": 19,
+     "nubes": 6,
+     "st": 36
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 32,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 12,
+     "st": 37
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 32,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 9,
+     "st": 37
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 33,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 18,
+     "nubes": 17,
+     "st": 36
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 33,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 17,
+     "nubes": 23,
+     "st": 36
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 32,
+     "prob": 5,
+     "mm": 0.1,
+     "rafagas": 15,
+     "nubes": 25,
+     "st": 34
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 31,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 13,
+     "nubes": 19,
+     "st": 34
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 29,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 30,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 28,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 25,
+     "st": 31
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 26,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 37,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 26,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 10,
+     "nubes": 30,
+     "st": 29
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 25,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 10,
+     "nubes": 26,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 25,
+     "prob": 6,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 35,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 24,
+     "prob": 5,
+     "mm": 0.3,
+     "rafagas": 8,
+     "nubes": 27,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 23,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 22,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 23,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 26,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 22,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 35,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 22,
+     "prob": 4,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 21,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 22,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 7,
+     "nubes": 20,
+     "st": 25
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 24,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 8,
+     "nubes": 20,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 26,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 9,
+     "nubes": 19,
+     "st": 30
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 28,
+     "prob": 5,
+     "mm": 0.0,
+     "rafagas": 11,
+     "nubes": 16,
+     "st": 32
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 30,
+     "prob": 10,
+     "mm": 0.0,
+     "rafagas": 16,
+     "nubes": 16,
+     "st": 34
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 31,
+     "prob": 19,
+     "mm": 0.1,
+     "rafagas": 20,
+     "nubes": 28,
+     "st": 36
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": null,
+   "actualizado": "2026-12-06T13:17"
+  },
+  {
+   "id": "mar-del-plata",
+   "nombre": "Mar del Plata",
+   "lat": -38.0055,
+   "lon": -57.5426,
+   "aeropuertos": [
+    "SAZM"
+   ],
+   "ahora": {
+    "aeropuerto": "SAZM",
+    "nombre": "Mar del Plata",
+    "hora": "2026-12-06T13:00",
+    "temp": 27,
+    "punto_rocio": 16,
+    "viento": 26,
+    "rafagas": 50,
+    "tiempo": "parcialmente nublado",
+    "llueve": false,
+    "tormenta": false,
+    "granizo": false,
+    "crudo": "METAR SAZM 061600Z 34014G27KT 9999 FEW040 SCT100 27/16 Q1003"
+   },
+   "dias": [
+    {
+     "fecha": "2026-12-06",
+     "dia_semana": "domingo",
+     "max": 31,
+     "min": 17,
+     "viento": 34,
+     "st_max": 28,
+     "st_min": 17,
+     "uv": 9,
+     "prob_lluvia": 100,
+     "modelos_con_lluvia": 7,
+     "modelos_total": 7,
+     "mm": 3.2,
+     "franjas_lluvia": [
+      "noche"
+     ],
+     "rafagas": 50,
+     "nubes": 68,
+     "cape": 1550,
+     "cielo": "tormenta",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 30,
+       "min": 19,
+       "mm": 3.2,
+       "rafagas": 60
+      },
+      "gfs_seamless": {
+       "max": 33,
+       "min": 16,
+       "mm": 0.5,
+       "rafagas": 50
+      },
+      "icon_seamless": {
+       "max": 30,
+       "min": 18,
+       "mm": 3.0,
+       "rafagas": 54
+      },
+      "gem_seamless": {
+       "max": 31,
+       "min": 17,
+       "mm": 9.5,
+       "rafagas": 53
+      },
+      "meteofrance_seamless": {
+       "max": 25,
+       "min": 20,
+       "mm": 7.0,
+       "rafagas": 51
+      },
+      "ukmo_seamless": {
+       "max": 23,
+       "min": 18,
+       "mm": 3.9,
+       "rafagas": 32
+      },
+      "jma_seamless": {
+       "max": 27,
+       "min": 17,
+       "mm": 0.7,
+       "rafagas": null
+      }
+     },
+     "resto_del_dia": {
+      "prob_lluvia": 100,
+      "modelos_con_lluvia": 7,
+      "modelos_total": 7,
+      "mm": 3.0,
+      "franjas_lluvia": [
+       "noche"
+      ],
+      "rafagas": 48,
+      "nubes": 64,
+      "cape": 1550,
+      "cielo": "tormenta",
+      "desde": "13:00"
+     },
+     "frase": {
+      "texto": "Posible tormenta entre las 18 y las 19 h. Tené a mano el paraguas y atención al cielo. Para hoy: lluvia a la noche, máxima de 31° y mínima de 17°, ráfagas de hasta 48 km/h.",
+      "situacion": "alerta",
+      "seria": true
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia_semana": "lunes",
+     "max": 21,
+     "min": 12,
+     "viento": 29,
+     "st_max": 19,
+     "st_min": 10,
+     "uv": 9,
+     "prob_lluvia": 14,
+     "modelos_con_lluvia": 1,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 43,
+     "nubes": 34,
+     "cape": 430,
+     "cielo": "sol",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 19,
+       "min": 14,
+       "mm": 0.0,
+       "rafagas": 50
+      },
+      "gfs_seamless": {
+       "max": 19,
+       "min": 12,
+       "mm": 0.0,
+       "rafagas": 46
+      },
+      "icon_seamless": {
+       "max": 20,
+       "min": 13,
+       "mm": 0.0,
+       "rafagas": 40
+      },
+      "gem_seamless": {
+       "max": 17,
+       "min": 13,
+       "mm": 0.0,
+       "rafagas": 29
+      },
+      "meteofrance_seamless": {
+       "max": 21,
+       "min": 14,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "ukmo_seamless": {
+       "max": 18,
+       "min": 12,
+       "mm": 0.0,
+       "rafagas": 45
+      },
+      "jma_seamless": {
+       "max": 17,
+       "min": 13,
+       "mm": 0.9,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Ni frío ni calor, 21 grados. Día de esos que no hay que desperdiciar. Sumale viento, con ráfagas de 43 km/h. Temperatura amable: entre 12° y 21°. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "lindo",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia_semana": "martes",
+     "max": 23,
+     "min": 12,
+     "viento": 32,
+     "st_max": 20,
+     "st_min": 11,
+     "uv": 9,
+     "prob_lluvia": 29,
+     "modelos_con_lluvia": 2,
+     "modelos_total": 7,
+     "mm": 0.0,
+     "franjas_lluvia": [],
+     "rafagas": 45,
+     "nubes": 87,
+     "cape": 95,
+     "cielo": "nublado",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 21,
+       "min": 13,
+       "mm": 0.0,
+       "rafagas": 54
+      },
+      "gfs_seamless": {
+       "max": 21,
+       "min": 13,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "icon_seamless": {
+       "max": 21,
+       "min": 13,
+       "mm": 2.0,
+       "rafagas": 35
+      },
+      "gem_seamless": {
+       "max": 21,
+       "min": 13,
+       "mm": 1.0,
+       "rafagas": 38
+      },
+      "meteofrance_seamless": {
+       "max": 18,
+       "min": 14,
+       "mm": 0.0,
+       "rafagas": 49
+      },
+      "ukmo_seamless": {
+       "max": 17,
+       "min": 13,
+       "mm": 0.0,
+       "rafagas": 47
+      },
+      "jma_seamless": {
+       "max": 21,
+       "min": 13,
+       "mm": 0.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Día gris, 23 de máxima. No llueve, aunque tenga cara de que sí. Encima sopla: ráfagas de 45 km/h, agarrá bien lo que lleves. Temperatura amable: entre 12° y 23°. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "nublado",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia_semana": "miércoles",
+     "max": 24,
+     "min": 15,
+     "viento": 30,
+     "st_max": 23,
+     "st_min": 15,
+     "uv": 9,
+     "prob_lluvia": 71,
+     "modelos_con_lluvia": 5,
+     "modelos_total": 7,
+     "mm": 6.6,
+     "franjas_lluvia": [
+      "noche"
+     ],
+     "rafagas": 46,
+     "nubes": 94,
+     "cape": 275,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 24,
+       "min": 16,
+       "mm": 26.3,
+       "rafagas": 43
+      },
+      "gfs_seamless": {
+       "max": 24,
+       "min": 14,
+       "mm": 7.9,
+       "rafagas": 47
+      },
+      "icon_seamless": {
+       "max": 22,
+       "min": 15,
+       "mm": 0.0,
+       "rafagas": 36
+      },
+      "gem_seamless": {
+       "max": 23,
+       "min": 17,
+       "mm": 11.6,
+       "rafagas": 53
+      },
+      "meteofrance_seamless": {
+       "max": 21,
+       "min": 18,
+       "mm": 6.6,
+       "rafagas": 52
+      },
+      "ukmo_seamless": {
+       "max": 18,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 44
+      },
+      "jma_seamless": {
+       "max": 19,
+       "min": 17,
+       "mm": 2.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Lluvia a la noche. El paraguas va en la mochila, no en el perchero. Encima sopla: ráfagas de 46 km/h, agarrá bien lo que lleves. Temperatura amable: entre 15° y 24°. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia_semana": "jueves",
+     "max": 22,
+     "min": 14,
+     "viento": 37,
+     "st_max": 20,
+     "st_min": 13,
+     "uv": 9,
+     "prob_lluvia": 86,
+     "modelos_con_lluvia": 6,
+     "modelos_total": 7,
+     "mm": 3.9,
+     "franjas_lluvia": [
+      "madrugada"
+     ],
+     "rafagas": 56,
+     "nubes": 38,
+     "cape": 170,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 22,
+       "min": 15,
+       "mm": 11.6,
+       "rafagas": 58
+      },
+      "gfs_seamless": {
+       "max": 20,
+       "min": 14,
+       "mm": 46.1,
+       "rafagas": 71
+      },
+      "icon_seamless": {
+       "max": 21,
+       "min": 16,
+       "mm": 3.9,
+       "rafagas": 28
+      },
+      "gem_seamless": {
+       "max": 20,
+       "min": 14,
+       "mm": 3.5,
+       "rafagas": 63
+      },
+      "meteofrance_seamless": {
+       "max": 18,
+       "min": 16,
+       "mm": 17.4,
+       "rafagas": 75
+      },
+      "ukmo_seamless": {
+       "max": 19,
+       "min": 18,
+       "mm": 0.0,
+       "rafagas": 42
+      },
+      "jma_seamless": {
+       "max": 18,
+       "min": 16,
+       "mm": 1.1,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Se viene agua de madrugada. Llevá paraguas aunque al salir parezca que no. Encima sopla: ráfagas de 56 km/h, agarrá bien lo que lleves. Ni frío ni calor: de 14° a 22°. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia_semana": "viernes",
+     "max": 23,
+     "min": 13,
+     "viento": 25,
+     "st_max": 20,
+     "st_min": 14,
+     "uv": 9,
+     "prob_lluvia": 83,
+     "modelos_con_lluvia": 5,
+     "modelos_total": 6,
+     "mm": 4.7,
+     "franjas_lluvia": [
+      "tarde",
+      "noche"
+     ],
+     "rafagas": 34,
+     "nubes": 69,
+     "cape": 150,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 21,
+       "min": 14,
+       "mm": 5.4,
+       "rafagas": 33
+      },
+      "gfs_seamless": {
+       "max": 21,
+       "min": 12,
+       "mm": 0.0,
+       "rafagas": 27
+      },
+      "icon_seamless": {
+       "max": 23,
+       "min": 15,
+       "mm": 1.5,
+       "rafagas": 35
+      },
+      "gem_seamless": {
+       "max": 20,
+       "min": 14,
+       "mm": 4.0,
+       "rafagas": 30
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 19,
+       "min": 17,
+       "mm": 5.4,
+       "rafagas": 43
+      },
+      "jma_seamless": {
+       "max": 17,
+       "min": 14,
+       "mm": 6.3,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Llueve a la tarde y a la noche. Si colgaste ropa, ya sabés lo que tenés que hacer. Ni frío ni calor: de 13° a 23°. Ojo con el sol: índice UV 9, protector entre las 11 y las 16.",
+      "situacion": "lluvia_franja",
+      "seria": false
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia_semana": "sábado",
+     "max": 21,
+     "min": 14,
+     "viento": 27,
+     "st_max": 19,
+     "st_min": 14,
+     "uv": 9,
+     "prob_lluvia": 50,
+     "modelos_con_lluvia": 3,
+     "modelos_total": 6,
+     "mm": 0.3,
+     "franjas_lluvia": [],
+     "rafagas": 43,
+     "nubes": 76,
+     "cape": 90,
+     "cielo": "lluvia",
+     "por_modelo": {
+      "ecmwf_ifs": {
+       "max": 20,
+       "min": 16,
+       "mm": 0.0,
+       "rafagas": 42
+      },
+      "gfs_seamless": {
+       "max": 18,
+       "min": 12,
+       "mm": 0.0,
+       "rafagas": 41
+      },
+      "icon_seamless": {
+       "max": 20,
+       "min": 17,
+       "mm": 0.6,
+       "rafagas": 33
+      },
+      "gem_seamless": {
+       "max": 19,
+       "min": 16,
+       "mm": 7.7,
+       "rafagas": 50
+      },
+      "meteofrance_seamless": null,
+      "ukmo_seamless": {
+       "max": 19,
+       "min": 17,
+       "mm": 0.0,
+       "rafagas": 48
+      },
+      "jma_seamless": {
+       "max": 17,
+       "min": 14,
+       "mm": 14.0,
+       "rafagas": null
+      }
+     },
+     "frase": {
+      "texto": "Cielo indeciso. Paraguas en la mochila y a la calle. Y ojo con el viento: ráfagas de 43 km/h. Máxima de 21° y mínima de 14°, bastante agradable. UV 9: protector y gorra si vas a estar al sol.",
+      "situacion": "dudoso",
+      "seria": false
+     }
+    }
+   ],
+   "horas": [
+    {
+     "hora": "2026-12-06T13:00",
+     "temp": 28,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 45,
+     "nubes": 58,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-06T14:00",
+     "temp": 29,
+     "prob": 3,
+     "mm": 0.0,
+     "rafagas": 45,
+     "nubes": 50,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T15:00",
+     "temp": 29,
+     "prob": 9,
+     "mm": 0.0,
+     "rafagas": 43,
+     "nubes": 67,
+     "st": 28
+    },
+    {
+     "hora": "2026-12-06T16:00",
+     "temp": 29,
+     "prob": 28,
+     "mm": 0.2,
+     "rafagas": 40,
+     "nubes": 49,
+     "st": 27
+    },
+    {
+     "hora": "2026-12-06T17:00",
+     "temp": 28,
+     "prob": 47,
+     "mm": 0.1,
+     "rafagas": 33,
+     "nubes": 79,
+     "st": 26
+    },
+    {
+     "hora": "2026-12-06T18:00",
+     "temp": 23,
+     "prob": 63,
+     "mm": 1.0,
+     "rafagas": 35,
+     "nubes": 82,
+     "st": 21
+    },
+    {
+     "hora": "2026-12-06T19:00",
+     "temp": 21,
+     "prob": 57,
+     "mm": 1.7,
+     "rafagas": 24,
+     "nubes": 85,
+     "st": 21
+    },
+    {
+     "hora": "2026-12-06T20:00",
+     "temp": 20,
+     "prob": 51,
+     "mm": 0.7,
+     "rafagas": 20,
+     "nubes": 90,
+     "st": 20
+    },
+    {
+     "hora": "2026-12-06T21:00",
+     "temp": 20,
+     "prob": 44,
+     "mm": 0.1,
+     "rafagas": 22,
+     "nubes": 82,
+     "st": 20
+    },
+    {
+     "hora": "2026-12-06T22:00",
+     "temp": 19,
+     "prob": 27,
+     "mm": 0.0,
+     "rafagas": 23,
+     "nubes": 44,
+     "st": 19
+    },
+    {
+     "hora": "2026-12-06T23:00",
+     "temp": 19,
+     "prob": 16,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 35,
+     "st": 19
+    },
+    {
+     "hora": "2026-12-07T00:00",
+     "temp": 19,
+     "prob": 2,
+     "mm": 0.0,
+     "rafagas": 22,
+     "nubes": 16,
+     "st": 19
+    },
+    {
+     "hora": "2026-12-07T01:00",
+     "temp": 19,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 24,
+     "nubes": 16,
+     "st": 18
+    },
+    {
+     "hora": "2026-12-07T02:00",
+     "temp": 18,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 32,
+     "nubes": 19,
+     "st": 16
+    },
+    {
+     "hora": "2026-12-07T03:00",
+     "temp": 17,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 38,
+     "nubes": 42,
+     "st": 14
+    },
+    {
+     "hora": "2026-12-07T04:00",
+     "temp": 16,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 40,
+     "nubes": 67,
+     "st": 13
+    },
+    {
+     "hora": "2026-12-07T05:00",
+     "temp": 16,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 42,
+     "nubes": 68,
+     "st": 13
+    },
+    {
+     "hora": "2026-12-07T06:00",
+     "temp": 15,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 38,
+     "nubes": 69,
+     "st": 13
+    },
+    {
+     "hora": "2026-12-07T07:00",
+     "temp": 16,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 34,
+     "nubes": 53,
+     "st": 13
+    },
+    {
+     "hora": "2026-12-07T08:00",
+     "temp": 16,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 34,
+     "nubes": 38,
+     "st": 13
+    },
+    {
+     "hora": "2026-12-07T09:00",
+     "temp": 17,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 36,
+     "nubes": 23,
+     "st": 14
+    },
+    {
+     "hora": "2026-12-07T10:00",
+     "temp": 17,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 37,
+     "nubes": 27,
+     "st": 14
+    },
+    {
+     "hora": "2026-12-07T11:00",
+     "temp": 18,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 35,
+     "nubes": 26,
+     "st": 15
+    },
+    {
+     "hora": "2026-12-07T12:00",
+     "temp": 18,
+     "prob": 0,
+     "mm": 0.0,
+     "rafagas": 33,
+     "nubes": 32,
+     "st": 16
+    }
+   ],
+   "alertas_smn": [],
+   "tormenta": {
+    "nivel": "posible",
+    "desde": "18",
+    "hasta": "19",
+    "dia": "2026-12-06",
+    "detalles": [],
+    "rafagas": 45
+   },
+   "actualizado": "2026-12-06T13:17"
+  }
+ ]
+}
