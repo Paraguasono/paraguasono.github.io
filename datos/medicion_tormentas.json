@@ -1,0 +1,198 @@
+{
+ "calculado": "2026-12-26T06:18",
+ "dias": 90,
+ "desde": "2026-09-27",
+ "regla_actual": {
+  "modelos_que_deben_coincidir": 2,
+  "cape_para_senal_de_tormenta": 500,
+  "aciertos": 104,
+  "se_escaparon": 153,
+  "falsas_alarmas": 121,
+  "tramos": 3276,
+  "detectadas": 40,
+  "falsas": 54,
+  "puntaje": 28
+ },
+ "por_ciudad": {
+  "caba": {
+   "nombre": "CABA",
+   "aciertos": 12,
+   "se_escaparon": 12,
+   "falsas_alarmas": 10,
+   "tramos": 364,
+   "detectadas": 50,
+   "falsas": 45,
+   "puntaje": 35
+  },
+  "gba-norte": {
+   "nombre": "GBA Norte",
+   "aciertos": 9,
+   "se_escaparon": 10,
+   "falsas_alarmas": 15,
+   "tramos": 364,
+   "detectadas": 47,
+   "falsas": 62,
+   "puntaje": 26
+  },
+  "gba-sur-oeste": {
+   "nombre": "GBA Sur y Oeste",
+   "aciertos": 11,
+   "se_escaparon": 19,
+   "falsas_alarmas": 10,
+   "tramos": 364,
+   "detectadas": 37,
+   "falsas": 48,
+   "puntaje": 28
+  },
+  "la-plata": {
+   "nombre": "La Plata",
+   "aciertos": 9,
+   "se_escaparon": 13,
+   "falsas_alarmas": 18,
+   "tramos": 364,
+   "detectadas": 41,
+   "falsas": 67,
+   "puntaje": 22
+  },
+  "cordoba": {
+   "nombre": "Córdoba",
+   "aciertos": 18,
+   "se_escaparon": 33,
+   "falsas_alarmas": 19,
+   "tramos": 364,
+   "detectadas": 35,
+   "falsas": 51,
+   "puntaje": 26
+  },
+  "rosario": {
+   "nombre": "Rosario",
+   "aciertos": 23,
+   "se_escaparon": 29,
+   "falsas_alarmas": 8,
+   "tramos": 364,
+   "detectadas": 44,
+   "falsas": 26,
+   "puntaje": 38
+  },
+  "mendoza": {
+   "nombre": "Mendoza",
+   "aciertos": 6,
+   "se_escaparon": 21,
+   "falsas_alarmas": 11,
+   "tramos": 364,
+   "detectadas": 22,
+   "falsas": 65,
+   "puntaje": 16
+  },
+  "tucuman": {
+   "nombre": "Tucumán",
+   "aciertos": 10,
+   "se_escaparon": 5,
+   "falsas_alarmas": 26,
+   "tramos": 364,
+   "detectadas": 67,
+   "falsas": 72,
+   "puntaje": 24
+  },
+  "mar-del-plata": {
+   "nombre": "Mar del Plata",
+   "aciertos": 6,
+   "se_escaparon": 11,
+   "falsas_alarmas": 4,
+   "tramos": 364,
+   "detectadas": 35,
+   "falsas": 40,
+   "puntaje": 29
+  }
+ },
+ "alternativas": [
+  {
+   "modelos_que_deben_coincidir": 2,
+   "cape_para_senal_de_tormenta": 1000,
+   "aciertos": 73,
+   "se_escaparon": 184,
+   "falsas_alarmas": 77,
+   "tramos": 3276,
+   "detectadas": 28,
+   "falsas": 51,
+   "puntaje": 22
+  },
+  {
+   "modelos_que_deben_coincidir": 2,
+   "cape_para_senal_de_tormenta": 1500,
+   "aciertos": 62,
+   "se_escaparon": 195,
+   "falsas_alarmas": 50,
+   "tramos": 3276,
+   "detectadas": 24,
+   "falsas": 45,
+   "puntaje": 20
+  },
+  {
+   "modelos_que_deben_coincidir": 3,
+   "cape_para_senal_de_tormenta": 500,
+   "aciertos": 58,
+   "se_escaparon": 199,
+   "falsas_alarmas": 33,
+   "tramos": 3276,
+   "detectadas": 23,
+   "falsas": 36,
+   "puntaje": 20
+  },
+  {
+   "modelos_que_deben_coincidir": 3,
+   "cape_para_senal_de_tormenta": 1000,
+   "aciertos": 38,
+   "se_escaparon": 219,
+   "falsas_alarmas": 22,
+   "tramos": 3276,
+   "detectadas": 15,
+   "falsas": 37,
+   "puntaje": 14
+  },
+  {
+   "modelos_que_deben_coincidir": 3,
+   "cape_para_senal_de_tormenta": 1500,
+   "aciertos": 28,
+   "se_escaparon": 229,
+   "falsas_alarmas": 12,
+   "tramos": 3276,
+   "detectadas": 11,
+   "falsas": 30,
+   "puntaje": 10
+  },
+  {
+   "modelos_que_deben_coincidir": 4,
+   "cape_para_senal_de_tormenta": 500,
+   "aciertos": 24,
+   "se_escaparon": 233,
+   "falsas_alarmas": 12,
+   "tramos": 3276,
+   "detectadas": 9,
+   "falsas": 33,
+   "puntaje": 9
+  },
+  {
+   "modelos_que_deben_coincidir": 4,
+   "cape_para_senal_de_tormenta": 1000,
+   "aciertos": 14,
+   "se_escaparon": 243,
+   "falsas_alarmas": 8,
+   "tramos": 3276,
+   "detectadas": 5,
+   "falsas": 36,
+   "puntaje": 5
+  },
+  {
+   "modelos_que_deben_coincidir": 4,
+   "cape_para_senal_de_tormenta": 1500,
+   "aciertos": 8,
+   "se_escaparon": 249,
+   "falsas_alarmas": 5,
+   "tramos": 3276,
+   "detectadas": 3,
+   "falsas": 38,
+   "puntaje": 3
+  }
+ ]
+}
